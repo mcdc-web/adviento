@@ -1,0 +1,10 @@
+CALENDARIO INTERACTIVO PARA MEII Y DARWIN
+
+1. Abre index.html en Chrome, Edge o Firefox.
+2. Para las fotografías, cópialas en la carpeta img.
+3. Nombres previstos: dia-03.jpg, dia-05.jpg, dia-07.jpg, dia-09.jpg, dia-12.jpg, dia-16.jpg, dia-18.jpg y dia-24.jpg.
+4. Si quieres cambiar el nombre de una imagen, abre index.html y busca photo:"dia-03.jpg" dentro de const days. Cambia ese nombre por el archivo que tengas.
+5. Las puertas se pueden abrir en cualquier orden. El avance y las respuestas se guardan en ese navegador y dispositivo.
+6. Para compartir con Meii desde su teléfono, publica la carpeta completa en un hosting estático (por ejemplo Netlify). Mantén la carpeta img junto a index.html.
+
+No necesita instalación ni base de datos. Las fotografías deben estar incluidas en la carpeta img antes de publicar el sitio.
